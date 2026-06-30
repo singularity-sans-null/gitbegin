@@ -4,4 +4,4 @@ function greet(name) {
     return `Hello, ${name}!`;
 }
 
-console.log(greet("Developer"));
+console.log(greet("Developer Victor"));
